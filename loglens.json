@@ -1,0 +1,30 @@
+{
+    "version": "0.1.0",
+    "description": "One TUI, every log source, one query language.",
+    "homepage": "https://github.com/malagant/loglens",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/malagant/loglens/releases/download/v0.1.0/loglens_0.1.0_windows_amd64.zip",
+            "hash": "e75f0d3871ed40e637681f7ed76b99e654286713a757f4c16168aacc7d80c054"
+        },
+        "arm64": {
+            "url": "https://github.com/malagant/loglens/releases/download/v0.1.0/loglens_0.1.0_windows_arm64.zip",
+            "hash": "a17282dfe2061c7316a08d86d1fa304b671232d4819b1b50b412168efbadeb9f"
+        }
+    },
+    "bin": "loglens.exe",
+    "checkver": {
+        "github": "https://github.com/malagant/loglens"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/malagant/loglens/releases/download/v$version/loglens_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/malagant/loglens/releases/download/v$version/loglens_$version_windows_arm64.zip"
+            }
+        }
+    }
+}
